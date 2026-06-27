@@ -1,0 +1,42 @@
+name: "Proposta de Port de Biblioteca"
+description: "Proponha uma biblioteca hoje presa ao CUDA para ser portada para backends agnósticos."
+title: "[port] <nome da biblioteca>"
+labels: ["port-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use este formulário para propor uma biblioteca/algoritmo a ser portado.
+        Veja a [definição de port bem-sucedido](../blob/main/CONTRIBUTING.md).
+  - type: input
+    id: library
+    attributes:
+      label: Biblioteca / componente
+      placeholder: "ex.: cuFFT, uma rotina específica de cuBLAS, um kernel próprio..."
+    validations:
+      required: true
+  - type: input
+    id: upstream
+    attributes:
+      label: Origem (upstream) e licença
+      placeholder: "URL do projeto original + licença (precisa ser permissiva/royalty-free)"
+  - type: textarea
+    id: why
+    attributes:
+      label: Por que vale a pena
+      placeholder: Quem usa, qual a demanda, por que não há alternativa agnóstica boa hoje.
+    validations:
+      required: true
+  - type: dropdown
+    id: backends
+    attributes:
+      label: Backends-alvo desejados
+      multiple: true
+      options: [cpu, rocm, sycl, vulkan, metal, outro]
+    validations:
+      required: true
+  - type: textarea
+    id: difficulty
+    attributes:
+      label: Dificuldade estimada / riscos
+      placeholder: Uso de tensor cores? memória compartilhada? dependências CUDA-only?

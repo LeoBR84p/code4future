@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Governança — Code4Future</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo">C4</span> Code4Future</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('nav.site').classList.toggle('open')">☰</button>
+      <nav class="site">
+        <a href="index.html#missao">Missão</a>
+        <a href="index.html#principios">Princípios</a>
+        <a href="papeis.html">Papéis</a>
+        <a href="governanca.html">Governança</a>
+        <a href="participar.html">Participar</a>
+        <a id="nav-discuss" href="#" target="_blank" rel="noopener">Discussões</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>Governança</h2>
+      <p class="sub">
+        Meritocracia transparente. Decisões em aberto, poder vindo de histórico verificável,
+        e nenhuma empresa ou pessoa controlando o projeto sozinha.
+        <a href="https://github.com/leobr84p/code4future/blob/main/docs/GOVERNANCE.md" target="_blank" rel="noopener">Ver documento completo →</a>
+      </p>
+
+      <div class="grid">
+        <div class="card"><h3>Contribuidores</h3><p>Qualquer pessoa com ao menos 1 contribuição aceita. Decide o conteúdo dos próprios PRs e participa das discussões.</p></div>
+        <div class="card"><h3>Mantenedores</h3><p>Promovidos por mérito. Fazem merge nos seus módulos e concedem papéis de revisão.</p></div>
+        <div class="card"><h3>Conselho Técnico (TSC)</h3><p>5–9 mantenedores eleitos. Arquitetura, padrões, escolha de tecnologias-base e impasses.</p></div>
+        <div class="card"><h3>Coordenação de Comunidade</h3><p>Código de Conduta, moderação e eventos.</p></div>
+      </div>
+
+      <h2 style="margin-top:56px">Como decisões são tomadas</h2>
+      <div class="grid">
+        <div class="card"><h3>Lazy consensus</h3><p>Proposta aberta por ≥72h sem objeção fundamentada é aceita.</p></div>
+        <div class="card"><h3>Objeção fundamentada</h3><p>Qualquer contribuidor pode objetar com justificativa técnica — que precisa ser respondida.</p></div>
+        <div class="card"><h3>Votação em impasse</h3><p>O TSC vota; maioria simples decide; votos são públicos.</p></div>
+        <div class="card"><h3>Mudanças de princípio</h3><p>Exigem 2/3 do TSC + 14 dias de comentários.</p></div>
+      </div>
+
+      <div class="notice" style="margin-top:40px">
+        ⚖️ <strong>Cláusula imutável:</strong> o uso livre e <strong>sem royalties</strong> do código
+        não pode ser revogado por nenhuma decisão de governança — nem por unanimidade. A
+        democratização só é real se for irreversível.
+      </div>
+
+      <h2 style="margin-top:48px">Anti-captura</h2>
+      <p class="sub">Para que nenhum interesse comercial sequestre o projeto:</p>
+      <div class="grid">
+        <div class="card"><h3>Limite no TSC</h3><p>No máximo 2 membros do Conselho podem ter vínculo com a mesma empresa.</p></div>
+        <div class="card"><h3>Licença permissiva + royalty-zero</h3><p>Tornam um "sequestro" economicamente inútil: qualquer fork continua livre.</p></div>
+        <div class="card"><h3>Contas públicas</h3><p>Todo financiamento é transparente. Patrocinador não compra decisão técnica.</p></div>
+      </div>
+
+      <div class="btn-row" style="justify-content:flex-start;margin-top:40px">
+        <a class="btn btn-primary" href="participar.html">Participar</a>
+        <a class="btn btn-ghost" href="papeis.html">Ver papéis</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="container">
+      <div><strong>Code4Future</strong> · Computação livre, independente de fornecedor.</div>
+      <div><a href="https://github.com/leobr84p/code4future" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

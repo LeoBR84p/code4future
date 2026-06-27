@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Code4Future — Computação livre, independente de fornecedor</title>
+  <meta name="description" content="Comunidade aberta construindo um ecossistema de computação alternativo ao CUDA: bibliotecas vendor-agnostic, livres e sem royalties." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo">C4</span> Code4Future</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('nav.site').classList.toggle('open')">☰</button>
+      <nav class="site">
+        <a href="index.html#missao">Missão</a>
+        <a href="index.html#principios">Princípios</a>
+        <a href="papeis.html">Papéis</a>
+        <a href="governanca.html">Governança</a>
+        <a href="participar.html">Participar</a>
+        <a id="nav-discuss" href="#" target="_blank" rel="noopener">Discussões</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="tagline">// ou morrer tentando</div>
+      <h1>Um ecossistema de computação <span class="accent">livre e independente de fornecedor</span></h1>
+      <p class="lead">
+        A IA e a computação de alto desempenho dependem hoje de um único fornecedor e de sua
+        camada proprietária. Estamos construindo, peça por peça, uma alternativa aberta ao CUDA —
+        bibliotecas que rodam em AMD, Intel, Apple, Vulkan e CPU. Livres. Para sempre. Sem royalties.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="participar.html">Quero contribuir</a>
+        <a class="btn btn-ghost" href="https://github.com/leobr84p/code4future/blob/main/MANIFESTO.md" target="_blank" rel="noopener">Ler o Manifesto</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="missao">
+    <div class="container">
+      <h2>Por que existimos</h2>
+      <p class="sub">
+        Energia, estradas e a internet básica são tratadas como bens de interesse coletivo.
+        A capacidade de computar — treinar modelos, simular a natureza, fazer ciência — caminha
+        para ser igualmente essencial. Ela não pode pertencer a um único dono.
+      </p>
+      <div class="grid">
+        <div class="card">
+          <h3>🔓 Democratizar</h3>
+          <p>Reduzir a barreira de entrada em HPC e IA para startups, universidades, pesquisadores e nações.</p>
+        </div>
+        <div class="card">
+          <h3>🧩 Portar</h3>
+          <p>Adaptar bibliotecas hoje presas ao CUDA para backends agnósticos: ROCm, SYCL, Vulkan, Metal, CPU.</p>
+        </div>
+        <div class="card">
+          <h3>🤝 Doar tempo</h3>
+          <p>Cada pessoa contribui no ritmo que puder — uma hora ou cem. Juntas, viabilizamos o impossível sozinhas.</p>
+        </div>
+        <div class="card">
+          <h3>♾️ Para sempre livre</h3>
+          <p>Tudo sob Apache-2.0, com concessão de patente e <strong>cláusula de royalty-zero imutável</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios" class="section-alt">
+    <div class="container">
+      <h2>Princípios inegociáveis</h2>
+      <p class="sub">São a espinha dorsal da comunidade. Alguns deles não podem ser revogados por nenhuma decisão de governança.</p>
+      <div class="grid">
+        <div class="card"><h3><span class="num">01</span> Liberdade total de uso</h3><p>Livre, gratuito e perpétuo, sem qualquer royalty ou taxa de licença.</p></div>
+        <div class="card"><h3><span class="num">02</span> Independência de fornecedor</h3><p>Nada nosso pode exigir hardware de um só fabricante. Portabilidade verificável é condição de aceite.</p></div>
+        <div class="card"><h3><span class="num">03</span> Mérito verificável</h3><p>Testado, revisado e auditado. "Funciona na minha máquina" não é métrica.</p></div>
+        <div class="card"><h3><span class="num">04</span> Autoria rastreável</h3><p>Cada linha tem um autor identificável e crédito permanente.</p></div>
+        <div class="card"><h3><span class="num">05</span> Transparência radical</h3><p>Decisões e processos em aberto. Quem chega hoje entende o porquê.</p></div>
+        <div class="card"><h3><span class="num">06</span> Segurança de primeira classe</h3><p>Código que vai rodar em infraestrutura crítica é revisado por segurança antes do merge.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="fluxo">
+    <div class="container">
+      <h2>A cadeia de confiança</h2>
+      <p class="sub">Nenhuma linha de código entra no ecossistema validada apenas por quem a escreveu. Cada etapa é exercida por uma pessoa diferente.</p>
+      <div class="flow">
+        <span class="step">Proposta</span><span class="arrow">→</span>
+        <span class="step">Desenvolvimento</span><span class="arrow">→</span>
+        <span class="step">Cross-check</span><span class="arrow">→</span>
+        <span class="step">Revisão</span><span class="arrow">→</span>
+        <span class="step">Segurança</span><span class="arrow">→</span>
+        <span class="step">Aprovação</span><span class="arrow">→</span>
+        <span class="step">Merge</span><span class="arrow">→</span>
+        <span class="step">Auditoria</span>
+      </div>
+      <p style="margin-top:24px"><a href="papeis.html">Conheça os papéis em detalhe →</a></p>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container" style="text-align:center">
+      <h2>Doe um pouco do seu tempo</h2>
+      <p class="sub" style="margin: 0 auto 28px">Uma biblioteca de cada vez. Cadastre-se como contribuidor e ajude a libertar a computação.</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="participar.html">Participar agora</a>
+        <a class="btn btn-ghost" href="https://github.com/leobr84p/code4future" target="_blank" rel="noopener">Ver no GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="container">
+      <div>
+        <strong>Code4Future</strong> · Computação livre, independente de fornecedor.<br />
+        Código sob Apache-2.0 · Conteúdo sob CC BY 4.0
+      </div>
+      <div>
+        <a href="https://github.com/leobr84p/code4future/blob/main/MANIFESTO.md" target="_blank" rel="noopener">Manifesto</a>
+        <a href="https://github.com/leobr84p/code4future/blob/main/docs/LICENSING.md" target="_blank" rel="noopener">Licenciamento</a>
+        <a href="https://github.com/leobr84p/code4future/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">Conduta</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+name: "Cadastro de Contribuidor"
+description: "Inscreva-se como contribuidor da Code4Future."
+title: "[cadastro] <seu nome ou handle>"
+labels: ["contributor-application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bem-vindo(a) à **Code4Future**! Ao se cadastrar, você concorda com o
+        [Manifesto](../blob/main/MANIFESTO.md), o
+        [Código de Conduta](../blob/main/CODE_OF_CONDUCT.md) e as regras de
+        [licenciamento livre e sem royalties](../blob/main/docs/LICENSING.md).
+        Um mantenedor adicionará você ao `CONTRIBUTORS.yml`.
+  - type: input
+    id: name
+    attributes:
+      label: Nome
+      placeholder: Seu nome (como quer ser creditado)
+    validations:
+      required: true
+  - type: input
+    id: email
+    attributes:
+      label: E-mail dos commits
+      description: O MESMO e-mail que você usa em `git config user.email` (para atribuição de autoria).
+      placeholder: seu-email@exemplo.com
+    validations:
+      required: true
+  - type: dropdown
+    id: roles
+    attributes:
+      label: Papéis de interesse
+      description: Todos começam como developer/docs; papéis de confiança são concedidos por mérito.
+      multiple: true
+      options:
+        - developer
+        - docs
+        - security-analyst
+        - cross-checker
+        - reviewer
+        - domain-curator
+        - community
+    validations:
+      required: true
+  - type: input
+    id: areas
+    attributes:
+      label: Áreas de interesse
+      placeholder: "ex.: álgebra linear, backend ROCm, SYCL, visão computacional"
+  - type: textarea
+    id: about
+    attributes:
+      label: Conte um pouco sobre você
+      placeholder: Experiência, motivação, quanto tempo pretende doar, fuso horário...
+  - type: checkboxes
+    id: agreements
+    attributes:
+      label: Concordâncias
+      options:
+        - label: "Concordo em licenciar minhas contribuições sob Apache-2.0, de forma livre, perpétua e sem royalties."
+          required: true
+        - label: "Li e concordo com o Código de Conduta."
+          required: true
+        - label: "Assinarei meus commits com DCO (`git commit -s`)."
+          required: true

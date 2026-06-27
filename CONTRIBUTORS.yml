@@ -1,0 +1,34 @@
+# Registro oficial de contribuidores da Code4Future.
+#
+# Este arquivo é a fonte de verdade sobre quem é quem e quais papéis cada
+# pessoa exerce. É atualizado por Pull Request (cadastro) e revisado por um
+# mantenedor. O e-mail deve ser o MESMO usado nos commits (ver
+# docs/ATTRIBUTION.md), para que a autoria por linha seja corretamente ligada.
+#
+# Papéis válidos (ver docs/ROLES.md):
+#   developer, security-analyst, cross-checker, reviewer, approver,
+#   maintainer, auditor, domain-curator, docs, community
+#
+# Como se cadastrar:
+#   1. Pelo site (página "Participar"), que gera o PR/issue pré-preenchido; ou
+#   2. Editando este arquivo e abrindo um PR com o template de cadastro.
+#
+# Exemplo de entrada (copie e preencha):
+#
+# - handle: seu-usuario-github
+#   name: Seu Nome
+#   email: seu-email@exemplo.com        # o mesmo dos seus commits
+#   roles: [developer]
+#   timezone: America/Sao_Paulo         # opcional
+#   areas: [linalg, rocm]               # áreas de interesse (opcional)
+#   joined: 2026-06-27
+#   links:                              # opcional
+#     github: https://github.com/seu-usuario
+
+contributors:
+  - handle: leobr84p
+    name: Bernardo Leandro
+    email: bernardo.leandro@gmail.com
+    roles: [maintainer, domain-curator]
+    joined: 2026-06-27
+    note: Fundador da iniciativa.

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Papéis — Code4Future</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo">C4</span> Code4Future</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('nav.site').classList.toggle('open')">☰</button>
+      <nav class="site">
+        <a href="index.html#missao">Missão</a>
+        <a href="index.html#principios">Princípios</a>
+        <a href="papeis.html">Papéis</a>
+        <a href="governanca.html">Governança</a>
+        <a href="participar.html">Participar</a>
+        <a id="nav-discuss" href="#" target="_blank" rel="noopener">Discussões</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>Papéis dos contribuidores</h2>
+      <p class="sub">
+        A comunidade funciona como uma cadeia de confiança. Os papéis não são cargos de poder —
+        são funções que garantem qualidade, segurança e rastreabilidade. Uma mesma pessoa pode
+        acumular papéis, mas <strong>nunca dois papéis conflitantes na mesma contribuição</strong>.
+        <a href="https://github.com/leobr84p/code4future/blob/main/docs/ROLES.md" target="_blank" rel="noopener">Ver documento completo →</a>
+      </p>
+
+      <div class="grid">
+        <div class="card role"><span class="tag">developer</span><h3>Desenvolvedor</h3><p>Porta bibliotecas, cria abstrações, escreve testes e docs. Não aprova a própria contribuição.</p></div>
+        <div class="card role"><span class="tag">security-analyst</span><h3>Cibersegurança</h3><p>Avalia riscos de segurança antes do merge: memória, dependências, superfícies de ataque.</p></div>
+        <div class="card role"><span class="tag">cross-checker</span><h3>Cross-checker</h3><p>Reproduz os resultados em hardware/backend diferente do autor. A prova de que é mesmo agnóstico.</p></div>
+        <div class="card role"><span class="tag">reviewer</span><h3>Revisor</h3><p>Avalia qualidade técnica, arquitetura, legibilidade e cobertura de testes.</p></div>
+        <div class="card role"><span class="tag">approver</span><h3>Aprovador / Mantenedor</h3><p>Confere todos os gates e executa o merge. Não aprova onde foi autor ou revisor único.</p></div>
+        <div class="card role"><span class="tag">auditor</span><h3>Auditor</h3><p>Verifica, após o merge, que o processo foi seguido. Independente do fluxo que audita.</p></div>
+        <div class="card role"><span class="tag">domain-curator</span><h3>Curador de Domínio</h3><p>Mantém o roadmap de uma área, prioriza ports e mentora novatos.</p></div>
+        <div class="card role"><span class="tag">docs</span><h3>Documentador</h3><p>Tutoriais, referência de API, traduções e onboarding.</p></div>
+        <div class="card role"><span class="tag">community</span><h3>Coordenador de Comunidade</h3><p>Cuida das pessoas: modera, acolhe novatos e aplica o Código de Conduta.</p></div>
+      </div>
+
+      <h2 style="margin-top:56px">Regra de Segregação de Funções</h2>
+      <p class="sub">Nenhuma linha de código entra no ecossistema validada apenas por quem a escreveu. Para o <strong>mesmo</strong> PR, estas funções são exercidas por pessoas distintas:</p>
+      <div class="grid">
+        <div class="card"><h3>Autor ✗ Cross-checker</h3><p>Quem escreve não reproduz o próprio resultado.</p></div>
+        <div class="card"><h3>Autor ✗ Aprovador</h3><p>Quem escreve não dá o aval final.</p></div>
+        <div class="card"><h3>Security ✗ Autor</h3><p>Quem audita segurança não é o autor do código sensível.</p></div>
+        <div class="card"><h3>Aprovador ✗ Auditor</h3><p>Quem aprovou não audita o próprio merge.</p></div>
+      </div>
+
+      <div class="btn-row" style="justify-content:flex-start;margin-top:40px">
+        <a class="btn btn-primary" href="participar.html">Quero um papel</a>
+        <a class="btn btn-ghost" href="governanca.html">Como papéis são concedidos</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="container">
+      <div><strong>Code4Future</strong> · Computação livre, independente de fornecedor.</div>
+      <div><a href="https://github.com/leobr84p/code4future" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

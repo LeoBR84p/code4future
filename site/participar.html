@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Participar — Code4Future</title>
+  <meta name="description" content="Cadastre-se como contribuidor da Code4Future." />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="logo">C4</span> Code4Future</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('nav.site').classList.toggle('open')">☰</button>
+      <nav class="site">
+        <a href="index.html#missao">Missão</a>
+        <a href="index.html#principios">Princípios</a>
+        <a href="papeis.html">Papéis</a>
+        <a href="governanca.html">Governança</a>
+        <a href="participar.html">Participar</a>
+        <a id="nav-discuss" href="#" target="_blank" rel="noopener">Discussões</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <div class="container">
+      <h2>Cadastre-se como contribuidor</h2>
+      <p class="sub">
+        O site é estático e não armazena dados. Ao enviar, geramos um cadastro pré-preenchido
+        no GitHub (uma <em>issue</em>) que um mantenedor revisa e adiciona ao
+        <code>CONTRIBUTORS.yml</code>. Você também pode copiar o trecho YAML pronto e abrir um
+        Pull Request. Sua privacidade é sua: só vai para o GitHub o que você enviar.
+      </p>
+
+      <div class="notice info">
+        Use o <strong>mesmo e-mail</strong> dos seus commits (<code>git config user.email</code>).
+        É ele que liga sua autoria a cada linha de código que você escrever.
+      </div>
+
+      <form class="c4f" id="join-form" onsubmit="return false;">
+        <div class="field">
+          <label for="name">Nome *</label>
+          <div class="hint">Como você quer ser creditado.</div>
+          <input type="text" id="name" required />
+        </div>
+
+        <div class="field">
+          <label for="handle">Usuário do GitHub *</label>
+          <input type="text" id="handle" placeholder="seu-usuario" required />
+        </div>
+
+        <div class="field">
+          <label for="email">E-mail dos commits *</label>
+          <div class="hint">O mesmo de <code>git config user.email</code>.</div>
+          <input type="email" id="email" required />
+        </div>
+
+        <div class="field">
+          <label>Papéis de interesse *</label>
+          <div class="hint">Todos começam como <code>developer</code>/<code>docs</code>; papéis de confiança são concedidos por mérito.</div>
+          <div class="roles-chips" id="roles">
+            <label><input type="checkbox" value="developer" checked /> developer</label>
+            <label><input type="checkbox" value="docs" /> docs</label>
+            <label><input type="checkbox" value="security-analyst" /> security-analyst</label>
+            <label><input type="checkbox" value="cross-checker" /> cross-checker</label>
+            <label><input type="checkbox" value="reviewer" /> reviewer</label>
+            <label><input type="checkbox" value="domain-curator" /> domain-curator</label>
+            <label><input type="checkbox" value="community" /> community</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="areas">Áreas de interesse</label>
+          <input type="text" id="areas" placeholder="ex.: álgebra linear, backend ROCm, SYCL, visão computacional" />
+        </div>
+
+        <div class="field">
+          <label for="tz">Fuso horário</label>
+          <input type="text" id="tz" placeholder="America/Sao_Paulo" />
+        </div>
+
+        <div class="field">
+          <label for="about">Sobre você</label>
+          <textarea id="about" placeholder="Experiência, motivação, quanto tempo pretende doar..."></textarea>
+        </div>
+
+        <div class="field checks">
+          <label><input type="checkbox" id="agree-license" /> Concordo em licenciar minhas contribuições sob Apache-2.0, de forma livre, perpétua e <strong>sem royalties</strong>.</label>
+          <label><input type="checkbox" id="agree-coc" /> Li e concordo com o <a href="https://github.com/leobr84p/code4future/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">Código de Conduta</a>.</label>
+          <label><input type="checkbox" id="agree-dco" /> Assinarei meus commits com DCO (<code>git commit -s</code>).</label>
+        </div>
+
+        <div class="btn-row" style="justify-content:flex-start">
+          <button class="btn btn-primary" id="submit-issue">Enviar cadastro no GitHub</button>
+          <button class="btn btn-ghost" id="copy-yaml">Copiar YAML p/ Pull Request</button>
+        </div>
+        <p id="form-msg" style="margin-top:16px;color:var(--text-dim)"></p>
+      </form>
+
+      <div class="field" style="margin-top:28px">
+        <label>Trecho para <code>CONTRIBUTORS.yml</code></label>
+        <div class="hint">Gerado automaticamente conforme você preenche. Cole no arquivo e abra um PR, se preferir esse caminho.</div>
+        <pre class="snippet" id="yaml-out">  # preencha o formulário acima</pre>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site">
+    <div class="container">
+      <div><strong>Code4Future</strong> · Computação livre, independente de fornecedor.</div>
+      <div>
+        <a href="https://github.com/leobr84p/code4future" target="_blank" rel="noopener">GitHub</a>
+        <a href="papeis.html">Papéis</a>
+        <a href="governanca.html">Governança</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script>initJoinForm();</script>
+</body>
+</html>
